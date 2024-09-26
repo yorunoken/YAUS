@@ -1,3 +1,3 @@
-pub use self::shorten_url::shorten_url;
+pub use self::url::url;
 
-mod shorten_url;
+mod url;
